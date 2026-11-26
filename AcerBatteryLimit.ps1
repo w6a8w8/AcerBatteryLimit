@@ -13,6 +13,9 @@
 
 .EXAMPLE
     .\AcerBatteryLimit.ps1 -Action Off
+
+.NOTES
+    Version: 1.0.0
 #>
 
 [CmdletBinding()]
